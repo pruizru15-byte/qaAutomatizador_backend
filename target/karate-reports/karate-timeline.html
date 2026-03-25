@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Karate Timeline</title>
+    <style>
+      body, html { font-family: arial, sans-serif; font-size: 11pt; }
+      #visualization { box-sizing: border-box; width: 100%; height: 300px; }
+      .vis-item.failed { background-color: #F2928C; }
+      .page-heading { padding: 0.5em; margin-bottom: 0.5em; background-color: lightcyan; border: 1px solid gray; }
+    </style>
+    <script src="res/vis.min.js"></script>
+    <link href="res/vis.min.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="page-heading">
+      <a href="karate-summary.html">Summary</a>
+    </div>     
+    <div id="visualization"></div>
+    <script>
+var groups = [{"content":"main","id":1}];
+var items = [{"id":1,"group":1,"content":"features/usuarios[1:11]","start":1774419416453,"end":1774419417875,"title":"features/usuarios[1:11] 01:16:56.453-01:16:57.875 Registrar un nuevo usuario con datos válidos (POST)"},{"id":2,"group":1,"content":"features/usuarios[2:20]","start":1774419417882,"end":1774419420708,"title":"features/usuarios[2:20] 01:16:57.882-01:17:00.708 Intentar registrar un usuario con email duplicado (Caso Negativo)"},{"id":3,"group":1,"content":"features/usuarios[3:36]","start":1774419420714,"end":1774419422131,"title":"features/usuarios[3:36] 01:17:00.714-01:17:02.131 Intentar registrar un usuario con datos faltantes (Caso Negativo)"},{"id":4,"group":1,"content":"features/usuarios[4:43]","start":1774419422135,"end":1774419422885,"title":"features/usuarios[4:43] 01:17:02.135-01:17:02.885 Listar todos los usuarios registrados (GET)"},{"id":5,"group":1,"content":"features/usuarios[5:50]","start":1774419422893,"end":1774419425713,"title":"features/usuarios[5:50] 01:17:02.893-01:17:05.713 Buscar un usuario específico por ID (GET)"},{"id":6,"group":1,"content":"features/usuarios[6:67]","start":1774419425719,"end":1774419426294,"title":"features/usuarios[6:67] 01:17:05.719-01:17:06.294 Intentar buscar un usuario con ID inexistente (Caso Negativo)"},{"id":7,"group":1,"content":"features/usuarios[7:74]","start":1774419426299,"end":1774419429676,"title":"features/usuarios[7:74] 01:17:06.299-01:17:09.676 Actualizar la información de un usuario (PUT)"},{"id":8,"group":1,"content":"features/usuarios[8:98]","start":1774419429680,"end":1774419432994,"title":"features/usuarios[8:98] 01:17:09.680-01:17:12.994 Eliminar un usuario del sistema (DELETE)"}];
+</script>
+    <script>
+      var container = document.getElementById('visualization');
+      var timeline = new vis.Timeline(container);
+      timeline.setOptions({groupOrder: 'content'});
+      timeline.setGroups(new vis.DataSet(groups));
+      timeline.setItems(new vis.DataSet(items));
+    </script>
+  </body>
+</html>

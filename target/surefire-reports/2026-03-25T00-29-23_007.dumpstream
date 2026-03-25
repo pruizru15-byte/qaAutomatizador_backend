@@ -1,0 +1,12 @@
+# Created at 2026-03-25T00:29:24.529
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+
+# Created at 2026-03-25T00:29:24.530
+WARNING: sun.misc.Unsafe::invokeCleaner has been called by nonapi.io.github.classgraph.utils.FileUtils (file:/C:/Users/kaled/.m2/repository/io/github/classgraph/classgraph/4.8.160/classgraph-4.8.160.jar)
+
+# Created at 2026-03-25T00:29:24.531
+WARNING: Please consider reporting this to the maintainers of class nonapi.io.github.classgraph.utils.FileUtils
+
+# Created at 2026-03-25T00:29:24.531
+WARNING: sun.misc.Unsafe::invokeCleaner will be removed in a future release
+
